@@ -14,7 +14,19 @@ if you want to use virtual environment do the following
 ```
 python -m venv .venv
 ```
-
+or use more modern approach
+```
+uv init my-project
+cd my-project
+```
+This automatically creates .venv, installs the package, and updates a pyproject.toml and uv.lock file
+```
+uv add langgraph fastapi
+```
+run your package with uv
+```
+uv run app.py
+```
 ----
 python current version can be set by following 
 
